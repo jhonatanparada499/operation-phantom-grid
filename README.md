@@ -3,7 +3,7 @@
 Preparation documentation for event.
 
 ## Currenlty Reading
-- Practical SDR: page introduction
+- Practical SDR: page 19
 
 ## References
 - [PySDR: A Guide to SDR and DSP using Python](https://pysdr.org/content/intro)
